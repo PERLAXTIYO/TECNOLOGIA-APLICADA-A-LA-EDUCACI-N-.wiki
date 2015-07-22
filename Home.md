@@ -1,0 +1,11 @@
+BIENVENIDOS A LA WIKI TECNOLOGÍA APLICADA A LA EDUCACIÓN
+
+Son los requerimientos de la sociedad actual, los que están propiciando que los trabajadores de la educación transformen sus métodos y estrategias aplicando de manera pertinente en su contexto el uso de las TIC. Es por ello que resulta necesario crear modelos de actualización que permitan el uso de las tecnologías donde se dé cabida al desarrollo de actitudes de indagación, experimentación y gestión que favorecerán el desarrollo de una cultura científica y tecnológica.
+
+Promover en el sistema educativo la generación de nuevos espacios de conocimiento y ambientes de aprendizaje utilizando y aplicando las tecnologías educativas donde se genere la reflexión, el intercambio y la colaboración académica beneficiando e impactando al contexto educativo que apoye a los maestros en su intervención a través de estrategias y prácticas tecnológicas e inclusivas, donde se pretenden establecer estrategias de formación para la incorporación de las TIC como recurso generador de nuevos aprendizajes, todo ello permitiendo el desarrollo de habilidades y destrezas tecnológicas que desarrollen la creatividad el uso de estrategias y situaciones de trabajo relacionadas al contexto educativo, enriqueciendo con ello nuevos escenarios de trabajo.
+
+El camino para llevar a cabo una alfabetización tecnológica aún está lejos de  alcanzar sus propósitos, pero apoyada del uso de la tecnología permitirá mejorar la calidad de los procesos educativos, donde los docentes, y estudiantes. Por su parte, la función de los trabajadores de la educación es ahora resulta más importante, pues éste ha de demostrar al alumno que la inteligencia y la capacidad de discernir del hombre optimizando los recursos tecnológicos a su alcance para el logro de sus objetivos, es por sobre todo superior a la simple función de procesar y organizar información de la tecnología moderna.
+
+No esperar a una Escuela del Futuro sí no construir escuelas del presente con el uso de las tecnologías que sean equilibradas, humanas, funcionales y comprometidas a realizar un trabajo curricular centrado en la persona , donde exista la participación de todos los agentes internos y externos implicados en un proyecto educativo de excelencia.
+
+
